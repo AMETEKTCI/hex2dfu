@@ -182,7 +182,7 @@ jobs:
       isDraft: false
       tagSource: userSpecifiedTag
       tag: v$(GitBuildVersionSimple)
-      title: '.NET nanoFramework hex2dfu v$(GitBuildVersionSimple)'
+      title: 'v$(GitBuildVersionSimple)'
       assets: '$(Build.ArtifactStagingDirectory)/*'
       addChangeLog: true
       changeLogLabels: |
