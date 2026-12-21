@@ -1,2 +1,9 @@
-# Version for hex2dfu is set in version.json 
-dotnet pack .\source\nanoFramework.Tools.Hex2Dfu.csproj --configuration Release --output .\tool --runtime win-x86 --verbosity detailed -p:Platform=x86
+& dnx GitVersion.Tool --yes -- --output buildServer --config .\GitVersion.yml --update-project-files
+
+$fullSemVer = (& dnx GitVersion.Tool --yes -- --show-variable FullSemVer)
+
+Write-Output ""
+Write-Host "Assemblies and packages will be versioned $fullSemVer" -ForegroundColor Green
+Write-Output ""
+
+dotnet pack .\nanoFramework.Tools.Hex2Dfu\nanoFramework.Tools.Hex2Dfu.csproj --configuration Release --output .\tool --runtime win-x86 --verbosity normal -p:Platform=x86

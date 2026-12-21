@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="nanoFramework.Tools.Hex2Dfu\nanoFramework.Tools.Hex2Dfu.csproj">
+    <Platform Project="x86" />
+  </Project>
+</Solution>
