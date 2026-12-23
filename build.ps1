@@ -6,4 +6,4 @@ Write-Output ""
 Write-Host "Assemblies and packages will be versioned $fullSemVer" -ForegroundColor Green
 Write-Output ""
 
-dotnet pack .\nanoFramework.Tools.Hex2Dfu\nanoFramework.Tools.Hex2Dfu.csproj --configuration Release --output .\tool --runtime win-x86 --verbosity normal -p:Platform=x86
+dotnet pack .\nanoFramework.Tools.Hex2Dfu\nanoFramework.Tools.Hex2Dfu.csproj --configuration Release --output .\tool --verbosity normal

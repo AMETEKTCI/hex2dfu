@@ -1,18 +1,19 @@
 <Project Sdk="Microsoft.NET.Sdk">
-
+  
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <Configurations>Release;Debug</Configurations>
     <Platforms>x86</Platforms>
     <PlatformTarget>x86</PlatformTarget>
- 
-	<AssemblyName>hex2dfu</AssemblyName>
+
+    <AssemblyName>hex2dfu</AssemblyName>
     
-	<PackAsTool>true</PackAsTool>
+    <RuntimeIdentifier>win-x86</RuntimeIdentifier>
+    <PackAsTool>true</PackAsTool>
     <ToolCommandName>hex2dfu</ToolCommandName>
-    
-	<Authors>geoff.davis@ametek.com,AMETEKTCI</Authors>
+  
+    <Authors>geoff.davis@ametek.com,AMETEKTCI</Authors>
     <Product>hex2dfu</Product>
     <Copyright>Copyright © 2020 nanoFramework</Copyright>
     <Description>A console application to convert and/or pack HEX or BIN files to DFU packages. It supports the STMicroselectronics DFU extensions (DFUse).</Description>
@@ -21,7 +22,7 @@
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   
-  <PropertyGroup>
+    <PropertyGroup>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
@@ -33,5 +34,5 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
   </ItemGroup>
-	
+    
 </Project>
